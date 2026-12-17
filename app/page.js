@@ -21,7 +21,7 @@ export default function Home() {
       <Reveal><About /></Reveal>
       <Reveal><Skills /></Reveal>
       <Reveal><Projects /></Reveal>
-      <Reveal><Interests /></Reveal>
+      {/* <Reveal><Interests /></Reveal> */}
        <Reveal><Journey /></Reveal>
       <Reveal><Contact /></Reveal>
      

@@ -8,19 +8,22 @@ export default function Hero() {
 
   return (
     <section className="relative flex flex-col justify-center gap-8 py-10 lg:h-[calc(100vh-80px)] lg:min-h-[640px] lg:flex-row lg:items-center lg:justify-between lg:py-0">
-      <p aria-hidden="true" className="absolute inset-x-0 top-[8%] text-center font-heading text-[11vw] font-extrabold uppercase text-white/5 lg:text-[8rem]">
-        PORTFOLIO
+      <p aria-hidden="true" className="absolute inset-x-0 bottom-4 text-center font-heading text-[15vw] font-extrabold uppercase text-white/10 lg:bottom-auto lg:top-[8%] lg:text-[8rem] lg:text-white/5">
+         Portfolio
       </p>
-
+      
       <div className="rise relative z-10 max-w-md">
         <p className="flex items-center gap-2 text-sm uppercase tracking-widest text-white/60">
           <span className="size-2 animate-pulse rounded-full bg-sand" /> Open to internships
         </p>
         <p className="mt-6 text-2xl text-white/70 lg:text-3xl">Hello, I&apos;m</p>
         <h1 className="mt-1 font-heading text-5xl font-extrabold text-sand lg:text-7xl">{first}</h1>
-        <p className="font-heading text-4xl font-extrabold text-transparent [-webkit-text-stroke:1.5px_white] lg:text-5xl">
-          {rest.join(" ")}
+        <p className="font-heading text-4xl font-extrabold lg:text-5xl">
+           {rest.join(" ")}
         </p>
+        {/* <p className="font-heading text-4xl font-extrabold text-transparent [-webkit-text-stroke:1.5px_white] lg:text-5xl">
+          {rest.join(" ")}
+        </p> */}
         <Typing />
         <p className="mt-4 leading-7 text-white/60">{me.pitch}</p>
         <div className="mt-7 flex flex-wrap gap-4">
