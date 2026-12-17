@@ -79,8 +79,19 @@ export const interests = [
 
 
 export const journey = [
-  { year: "Now", title: "Building full-stack and AI projects", text: "A multilingual document assistant, a brain tumor detection app and a question bank system." },
-  { year: "Add year", title: "B.Tech Computer Engineering", text: "Vidyalankar Institute of Technology. Add what you focus on." },
-  { year: "Add year", title: "Learning React, Next.js and Node.js", text: "Add a course, a certificate or a hackathon here." },
-  { year: "Add year", title: "Started coding", text: "Add the moment or the first thing you made." },
+  {
+    year: "2026 - 2027",
+    title: "Building solutions as websites",
+    text: "Focusing on full-stack web apps that solve real problems, including a multilingual document assistant, a brain tumor detection app and a question bank system.",
+  },
+  {
+    year: "2025 - 2026",
+    title: "Web development certificate, Apna College",
+    text: "Completed a web development course and learned HTML, CSS and JavaScript, which led to my full-stack projects.",
+  },
+  {
+    year: "First year of B.Tech",
+    title: "Started with Java",
+    text: "Began learning programming with Java and built simple projects to practise the basics.",
+  },
 ];
