@@ -44,8 +44,10 @@ export const skills = {
   "AI": ["Prompt writing", "AI coding assistants", "AI APIs", "Machine learning basics"],
 };
 
-export const about =
-  "I'm a fresher who enjoys building full-stack web apps. I work with React, Next.js and Node.js, and I'm exploring how AI APIs can make apps more useful. I'm looking for my first web developer role.";
+export const about = [
+  "Hey, I'm **Samruddhi**, a **full-stack developer** who builds **responsive web apps** with **React, Next.js and Node.js**, and adds **AI features** using APIs.",
+  "I've built a **multilingual document assistant** that answers questions in **English, Hindi and Marathi**, a **brain tumor detection** web app and a **question bank system**. I like making things that are **fast, easy to use and genuinely helpful**.",
+];
 
 export const education = [
   {
@@ -73,4 +75,12 @@ export const interests = [
   { title: "Reading", text: "Always happy with a good book. Ask me for a recommendation." },
   { title: "Trekking", text: "I love travelling and treks, where the view rewards the climb." },
   { title: "Designing", text: "I enjoy designing web apps and templates that feel easy to use." },
+];
+
+
+export const journey = [
+  { year: "Now", title: "Building full-stack and AI projects", text: "A multilingual document assistant, a brain tumor detection app and a question bank system." },
+  { year: "Add year", title: "B.Tech Computer Engineering", text: "Vidyalankar Institute of Technology. Add what you focus on." },
+  { year: "Add year", title: "Learning React, Next.js and Node.js", text: "Add a course, a certificate or a hackathon here." },
+  { year: "Add year", title: "Started coding", text: "Add the moment or the first thing you made." },
 ];
